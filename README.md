@@ -2,8 +2,6 @@
   <img src="./header.svg" width="100%" alt="İbrahim Kerem Gümüş" />
 </p>
 
-AI Engineer at **Arvato** in Istanbul. I design and build production multi-agent systems, MCP servers, and GraphRAG pipelines on Microsoft Azure, alongside self-hosted vLLM inference setups.
-
 <p>
   <a href="https://www.linkedin.com/in/ibrahimkeremgumus/">
     <img src="https://img.shields.io/badge/LinkedIn-161B22?style=flat-square&logo=linkedin&logoColor=8B949E" alt="LinkedIn" />
