@@ -1,5 +1,5 @@
 <p>
-  <img src="./header.svg" width="100%" alt="İbrahim Kerem Gümüş" />
+  <img src="./header.svg" width="100%" alt="Kerem Gümüş" />
 </p>
 
 <p>
