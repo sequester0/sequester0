@@ -2,13 +2,9 @@
   <img src="./header.svg" width="100%" alt="Kerem Gümüş" />
 </p>
 
-<p>
-  <a href="https://www.linkedin.com/in/ibrahimkeremgumus/">
-    <img src="https://img.shields.io/badge/LinkedIn-161B22?style=flat-square&logo=linkedin&logoColor=8B949E" alt="LinkedIn" />
-  </a>
-  <a href="mailto:i.keremgumus@hotmail.com">
-    <img src="https://img.shields.io/badge/Email-161B22?style=flat-square&logo=maildotru&logoColor=8B949E" alt="Email" />
-  </a>
+<p align="center">
+  <a href="https://www.linkedin.com/in/ibrahimkeremgumus/"><img src="https://img.shields.io/badge/LinkedIn-161B22?style=flat-square&logo=linkedin&logoColor=8B949E" alt="LinkedIn" /></a>
+  <a href="mailto:i.keremgumus@hotmail.com"><img src="https://img.shields.io/badge/Email-161B22?style=flat-square&logo=maildotru&logoColor=8B949E" alt="Email" /></a>
 </p>
 
 ---
